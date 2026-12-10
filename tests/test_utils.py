@@ -608,7 +608,7 @@ class TestReadCSV:
             verbose=False,
         )
 
-        assert process.call_args.args[1] == 10
+        assert process.call_args.kwargs['sample_rate'] == 10
         assert info['SampleRate'] == 10
         assert info['ResampleRate'] == 10
 
