@@ -164,7 +164,8 @@ def read(
         data = data[~data.index.duplicated(keep='first')]
 
         data, info = actipy.process(
-            data, sample_rate,
+            data,
+            sample_rate=sample_rate,
             lowpass_hz=None,
             calibrate_gravity=True,
             calibrate_gravity_kwargs={'stdtol_min': calibration_stdtol_min},
